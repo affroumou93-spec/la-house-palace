@@ -1,0 +1,362 @@
+/* --- RESET & VARIABLES --- */
+:root {
+    --terracotta: #D96C3A;
+    --bleu-nuit: #1A2B4C;
+    --sable: #F4EFE6;
+    --blanc: #FFFFFF;
+    --gris-texte: #555555;
+    
+    --font-title: 'Playfair Display', serif;
+    --font-text: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-text);
+    color: var(--bleu-nuit);
+    background-color: var(--sable);
+    line-height: 1.6;
+}
+
+/* --- BOUTONS --- */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--terracotta);
+    color: var(--blanc);
+}
+
+.btn-primary:hover {
+    background-color: #c45a2b;
+}
+
+.btn-secondary {
+    background-color: var(--blanc);
+    color: var(--bleu-nuit);
+}
+
+.btn-whatsapp {
+    background-color: #25D366; /* Vert WhatsApp */
+    color: var(--blanc);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--terracotta);
+    color: var(--terracotta);
+    padding: 8px 16px;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* --- HEADER --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: var(--blanc);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.1;
+}
+
+.logo-main {
+    font-family: var(--font-title);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--bleu-nuit);
+}
+
+.logo-sub {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    color: var(--terracotta);
+    font-weight: 600;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--bleu-nuit);
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: none; /* Caché sur mobile pour l'instant */
+}
+
+/* --- HÉRO --- */
+.hero {
+    background: linear-gradient(rgba(26, 43, 76, 0.7), rgba(26, 43, 76, 0.7)), url('https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--blanc);
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-title {
+    font-family: var(--font-title);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* --- AVANTAGES --- */
+.advantages {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background-color: var(--blanc);
+}
+
+.advantage-card {
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: var(--sable);
+}
+
+.advantage-card .icon {
+    font-size: 2rem;
+    color: var(--terracotta);
+    margin-bottom: 10px;
+}
+
+.advantage-card h3 {
+    font-family: var(--font-title);
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+}
+
+.advantage-card p {
+    font-size: 0.9rem;
+    color: var(--gris-texte);
+}
+
+/* --- SECTION CHAMBRES --- */
+.rooms-section {
+    padding: 50px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-header h2 {
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+    color: var(--bleu-nuit);
+}
+
+.section-header p {
+    color: var(--gris-texte);
+    font-size: 0.95rem;
+}
+
+.rooms-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Défilement horizontal */
+    padding-bottom: 20px;
+    scroll-snap-type: x mandatory;
+}
+
+.room-card {
+    min-width: 280px;
+    background: var(--blanc);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    scroll-snap-align: start;
+}
+
+.room-image {
+    height: 200px;
+    background-color: #ddd; /* Couleur temporaire */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-weight: 600;
+}
+
+.room-info {
+    padding: 15px;
+}
+
+.room-info h3 {
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.room-price {
+    color: var(--terracotta);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* --- SIMULATEUR --- */
+.simulator-section {
+    background-color: var(--bleu-nuit);
+    padding: 50px 20px;
+    color: var(--blanc);
+    text-align: center;
+}
+
+.simulator-container h2 {
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.simulator-container p {
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.simulator-form {
+    background: var(--blanc);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    color: var(--bleu-nuit);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: var(--font-text);
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: var(--bleu-nuit);
+    color: var(--blanc);
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 2px solid var(--terracotta);
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.footer .logo-main {
+    color: var(--blanc);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    opacity: 0.6;
+    margin-top: 20px;
+}
+
+/* --- RESPONSIVE (TABLETTE & ORDINATEUR) --- */
+@media (min-width: 768px) {
+    .nav-link {
+        display: block; /* On affiche les liens sur grand écran */
+    }
+    
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+    .advantages {
+        flex-direction: row;
+        justify-content: center;
+        padding: 60px 10%;
+    }
+    
+    .advantage-card {
+        flex: 1;
+    }
+    
+    .simulator-form {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La House Palace - Hôtel Boutique à Yopougon, Abidjan</title>
+    <!-- On charge les polices Google Fonts : Playfair Display (titres) et Montserrat (textes) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- On charge les icônes (pour le wifi, l'argent, etc.) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (Barre de navigation) -->
+    <header class="header">
+        <div class="logo">
+            <!-- Remplacer par ton logo plus tard, ici on met le texte en attendant -->
+            <span class="logo-main">La House</span>
+            <span class="logo-sub">PALACE</span>
+        </div>
+        <nav class="nav">
+            <a href="#chambres" class="nav-link">Les 7 Univers</a>
+            <a href="#simulateur" class="nav-link">Simuler</a>
+            <a href="https://wa.me/" class="btn btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> Réserver
+            </a>
+        </nav>
+    </header>
+
+    <!-- 2. SECTION HÉRO (Bannière) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">L'accueil d'un Palace, le confort d'une maison.</h1>
+            <p class="hero-subtitle">7 univers uniques à Yopougon, Abidjan. Des chambres pensées pour vous reposer, à petit prix.</p>
+            <div class="hero-buttons">
+                <a href="#chambres" class="btn btn-primary">Découvrir les 7 univers</a>
+                <a href="https://wa.me/2250717914835" class="btn btn-secondary">
+                    <i class="fab fa-whatsapp"></i> Discuter sur WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECTION AVANTAGES -->
+    <section class="advantages">
+        <div class="advantage-card">
+            <i class="fas fa-hand-holding-usd icon"></i>
+            <h3>Des prix accessibles</h3>
+            <p>Le luxe et le confort ne devraient pas coûter une fortune. Profitez de prestations de qualité à petit prix.</p>
+        </div>
+        <div class="advantage-card">
+            <i class="fas fa-wifi icon"></i>
+            <h3>Tout le confort inclus</h3>
+            <p>Wifi haut débit, climatisation, TV écran plat... Vous n'avez rien à apporter, on a tout prévu.</p>
+        </div>
+        <div class="advantage-card">
+            <i class="fas fa-map-marker-alt icon"></i>
+            <h3>Un emplacement pratique</h3>
+            <p>Situé à Yopougon, notre hôtel est proche de tout ce dont vous avez besoin pour un séjour agréable.</p>
+        </div>
+    </section>
+
+    <!-- 4. SECTION LES 7 UNIVERS -->
+    <div id="chambres" class="rooms-section">
+        <div class="section-header">
+            <h2>Chaque chambre raconte une histoire.</h2>
+            <p>Laquelle sera la vôtre aujourd'hui ?</p>
+        </div>
+        
+        <!-- Ici, le carrousel de chambres -->
+         <div class="rooms-carousel">
+            <div!-- Carte 1 -->
+            <div class="room-card">
+                <div class="room-image"><img src="https://i.postimg.cc/ydz8Bt0L/IMG-20261008-WA9312.jpg" style="width:100%; height:100%; object-fit:cover;" alt="Love Room"></div>
+                <div class="room-info">
+                    <h3>Love Room</h3>
+                    <p class="room-price">Dès 2 500 FCFA / h</p>
+                   <a href="love-room.html" class="btn btn-outline" style="text-decoration: none; display: inline-block;">Voir la chambre</a> 
+                </div>
+            </div>
+            <!-- Carte 2 -->
+            <div class="room-card">
+                <div class="room-image"><img src="https://i.postimg.cc/m2rX8r0f/IMG-20261008-WA0045.jpg" style="width:100%; height:100%; object-fit:cover;" alt="Love Room"></div>
+                <div class="room-info">
+                    <h3>Chambre Émeraude</h3>
+                    <p class="room-price">Dès 2 500 FCFA / h</p>
+                    <a href="chambre-emeraude.html" class="btn btn-outline" style="text-decoration: none; display: inline-block;">Voir la chambre</a>
+                </div>
+            </div>
+            <!-- Carte 3 -->
+            <div class="room-card">
+                <div class="room-image"><img src="https://i.postimg.cc/yxrXmLLZ/IMG-20261008-WA6512.jpg" style="width:100%; height:100%; object-fit:cover;" alt="Love Room"></div>
+                <div class="room-info">
+                    <h3>Chambre Printemps</h3>
+                    <p class="room-price">Dès 2 500 FCFA / h</p>
+                    <button class="btn btn-outline">Voir la chambre</button>
+                </div>
+            </div>
+          <!-- Carte 4 -->
+<div class="room-card">
+    <div class="room-image"><img src="https://i.postimg.cc/SQrh5JRr/IMG-20261008-WA0053.jpg" style="width:100%; height:100%; object-fit:cover;" alt="La Chambre Terre"></div>
+    <div class="room-info">
+        <h3>La Chambre Terre</h3>
+        <p class="room-price">Dès 2 500 FCFA / h</p>
+        <button class="btn btn-outline">Voir la chambre</button>
+    </div>
+</div>
+
+<!-- Carte 5 -->
+<div class="room-card">
+    <div class="room-image"><img src="https://i.postimg.cc/25qNJwMy/IMG-20261008-WA9613.jpg" style="width:100%; height:100%; object-fit:cover;" alt="La Chambre Nuage"></div>
+    <div class="room-info">
+        <h3>La Chambre Nuage</h3>
+        <p class="room-price">Dès 2 500 FCFA / h</p>
+        <button class="btn btn-outline">Voir la chambre</button>
+    </div>
+</div>
+
+<!-- Carte 6 -->
+<div class="room-card">
+    <div class="room-image"><img src="https://i.postimg.cc/v86PgjFZ/IMG-20261008-WA0055.jpg" style="width:100%; height:100%; object-fit:cover;" alt="La Royale"></div>
+    <div class="room-info">
+        <h3>La Royale</h3>
+        <p class="room-price">Dès 2 500 FCFA / h</p>
+        <button class="btn btn-outline">Voir la chambre</button>
+    </div>
+</div>
+
+<!-- Carte 7 -->
+<div class="room-card">
+    <div class="room-image"><img src="https://i.postimg.cc/wTp15tPf/IMG-20261010-WA3209.jpg" style="width:100%; height:100%; object-fit:cover;" alt="Chambre Candy"></div>
+     <div class="room-info">
+          <h3>Chambre Candy</h3>
+          <p class="room-price">Dès 2 500 FCFA / h</p>
+          <button class="btn btn-outline">Voir la chambre</button>
+         </div>
+    </div>
+        
+    </div> <!-- Fin du carrousel -->
+</section> <!-- Fin de la section des 7 univers -->
+  
+    <!-- 5. SECTION SIMULATEUR -->
+  
+    <section id="simulateur" class="simulator-section">
+        <div class="simulator-container">
+            <h2>Prêt à vous évader ?</h2>
+            <p>Renseignez vos dates et le nombre de personnes pour découvrir nos offres.</p>
+            <form class="simulator-form">
+                <div class="form-group">
+                    <label>Date d'arrivée</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Date de départ</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Nombre de personnes</label>
+                    <select>
+                        <option value="1">1 personne</option>
+                        <option value="2" selected>2 personnes</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Vérifier les prix sur WhatsApp</button>
+            </form>
+        </div>
+    </section>
+  <!-- SECTION CARTE -->
+<section class="map-section" style="padding: 40px 20px; background-color: #fff;">
+    <h2 style="font-family: var(--font-title); text-align: center; margin-bottom: 20px; color: var(--bleu-nuit);">Nous trouver</h2>
+    <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <iframe src="https://maps.google.com/maps?q=Poign%C3%A9e%20dor%C3%A9e%2C%20Abidjan&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+
+<!-- 6. FOOTER -->
+<footer class="footer">
+    <div class="footer-logo">
+        <span class="logo-main">La House</span>
+        <span class="logo-sub">PALACE</span>
+    </div>
+    <p><a href="https://maps.app.goo.gl/eUzyv2FJ8ZYYyscA6?g_st=ac" target="_blank" style="color: #ccc; text-decoration: none;">Rue T73, 311, Yopougon, Abidjan, Côte d'Ivoire</a></p>
+    <div class="footer-links">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité (RGPD)</a>
+    </div>
+    <p class="copyright">© 2024 La House Palace. Tous droits réservés.</p>
+</footer>
+
+
+<!-- Script pour le simulateur -->
+<script>
+    document.querySelector('.simulator-form').addEventListener('submit', function(e) {
+        e.preventDefault(); // Empêche la page de se recharger
+
+        // 1. On récupère les dates et le nombre de personnes
+        const dateArrivee = document.querySelector('input[type="date"]').value;
+        const dateDepart = document.querySelectorAll('input[type="date"]')[1].value;
+        const nbPersonnes = document.querySelector('select').value;
+
+        // 2. On vérifie que les dates sont bien remplies
+        if(!dateArrivee || !dateDepart) {
+            alert("Veuillez sélectionner vos dates d'arrivée et de départ.");
+            return;
+        }
+
+        // 3. On prépare le message WhatsApp
+        // REMPLACE 2250707070707 PAR TON VRAI NUMÉRO ICI
+        const numeroWhatsApp = "2250717914935"; 
+        
+        const message = `Bonjour La House Palace, je souhaite réserver du ${dateArrivee} au ${dateDepart} pour ${nbPersonnes} personne(s). Pourriez-vous me confirmer les tarifs et la disponibilité ?`;
+
+        // 4. On ouvre WhatsApp avec le message
+        const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank');
+    });
+</script>
+</body>
+</html>

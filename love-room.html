@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Room - La House Palace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Petits styles spécifiques à cette page */
+        .room-detail-header {
+            padding: 80px 20px 40px;
+            text-align: center;
+            background-color: var(--sable);
+        }
+        .room-detail-header h1 {
+            font-family: var(--font-title);
+            font-size: 2.5rem;
+            color: var(--bleu-nuit);
+            margin-bottom: 10px;
+        }
+        .room-main-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .room-description {
+            font-size: 1.1rem;
+            color: var(--gris-texte);
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            background: var(--blanc);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .price-table th, .price-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        .price-table th {
+            background-color: var(--bleu-nuit);
+            color: var(--blanc);
+            font-family: var(--font-title);
+            font-size: 1.1rem;
+        }
+        .price-table td {
+            font-weight: 600;
+            color: var(--bleu-nuit);
+        }
+        .price-table tr:last-child td {
+            border-bottom: none;
+        }
+        .equipments-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+        .equipments-list span {
+            background: var(--sable);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: var(--bleu-nuit);
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--bleu-nuit);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barre de navigation simplifiée -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-main">La House</span>
+            <span class="logo-sub">PALACE</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Retour à l'accueil</a>
+            <a href="https://wa.me/2250717914935" class="btn btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> Réserver
+            </a>
+        </nav>
+    </header>
+
+    <!-- Contenu de la chambre -->
+    <main class="container" style="padding: 20px; max-width: 800px; margin: 0 auto;">
+        
+        <div class="room-detail-header">
+            <h1>Love Room</h1>
+            <p style="color: var(--terracotta); font-weight: 600;">L'Univers Passionné</p>
+        </div>
+
+        <!-- Remplace ce lien par ta vraie photo de la Love Room -->
+        <img src="https://i.postimg.cc/ydz8Bt0L/IMG-20261008-WA9312.jpg" alt="Love Room" class="room-main-image">
+
+        <p class="room-description">
+            Un cocon intime et chaleureux pensé pour les amoureux. Laissez-vous séduire par son atmosphère tamisée et ses tons chauds, idéal pour une escapade romantique ou une pause à deux loin du quotidien.
+        </p>
+
+        <h2 style="font-family: var(--font-title); color: var(--bleu-nuit); margin-bottom: 15px;">Équipements inclus</h2>
+        <div class="equipments-list">
+            <span>Lit King Size 180x200</span>
+            <span>Climatisation</span>
+            <span>Wi-Fi haut débit</span>
+            <span>TV 4K 55"</span>
+            <span>Mini réfrigérateur</span>
+            <span>Peignoirs & Pantoufles</span>
+            <span>Eau minérale</span>
+            <span>Gadgets à emporter</span>
+            <span>Literie haut de gamme</span>
+        </div>
+
+        <h2 style="font-family: var(--font-title); color: var(--bleu-nuit); margin-bottom: 15px;">Tarifs</h2>
+        <table class="price-table">
+            <thead>
+                <tr>
+                    <th>Formule</th>
+                    <th>Prix</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Passage 1 heure</td><td>2 500 FCFA</td></tr>
+                <tr><td>Passage 2 heures</td><td>5 000 FCFA</td></tr>
+                <tr><td>Passage 3 heures</td><td>6 000 FCFA</td></tr>
+                <tr><td>Demi-journée</td><td>10 000 FCFA</td></tr>
+                <tr><td>Nuitée Standard</td><td>10 000 FCFA</td></tr>
+                <tr><td>Nuitée Confort +</td><td>15 000 FCFA</td></tr>
+                <tr><td>Séjour 24h</td><td>20 000 FCFA</td></tr>
+            </tbody>
+        </table>
+
+        <!-- Bouton de réservation directe pour cette chambre -->
+        <a href="https://wa.me/2250717914935?text=Bonjour%20La%20House%20Palace,%20je%20souhaite%20réserver%20la%20Love%20Room.%20Pourriez-vous%20me%20confirmer%20la%20disponibilité%20?" class="btn btn-primary btn-full" target="_blank" style="margin-bottom: 20px; display: block; text-align: center;">
+            <i class="fab fa-whatsapp"></i> Réserver la Love Room
+        </a>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="back-link">← Retour aux 7 univers</a>
+        </div>
+
+    </main>
+
+    <footer class="footer" style="margin-top: 40px;">
+        <p>© 2024 La House Palace. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
